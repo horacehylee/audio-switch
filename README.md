@@ -6,12 +6,14 @@
 
 Headphones when the world is loud, speakers when it isn't. Windows buries that switch in the Settings app, so you pay a small tax every time you move. Audio Switch deletes the trip. Press Scroll Lock, sound moves, done.
 
-<table>
-  <tr>
-    <td align="center" valign="top"><sub><b>Popup</b></sub><br><img src="assets/screenshot-popup.png" width="320" alt="Popup showing the current default output and a swap button"></td>
-    <td align="center" valign="top"><sub><b>Settings</b></sub><br><img src="assets/screenshot-settings.png" width="320" alt="Settings screen with hotkey capture and device pickers"></td>
-  </tr>
-</table>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="top"><sub><b>Popup</b></sub><br><img src="assets/screenshot-popup.png" width="320" alt="Popup showing the current default output and a swap button"></td>
+      <td align="center" valign="top"><sub><b>Settings</b></sub><br><img src="assets/screenshot-settings.png" width="320" alt="Settings screen with hotkey capture and device pickers"></td>
+    </tr>
+  </table>
+</div>
 
 ## Why you'll like it
 
