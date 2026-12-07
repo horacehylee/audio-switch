@@ -1,0 +1,6 @@
+{
+  "name": "audio-switch-scripts",
+  "private": true,
+  "type": "module",
+  "dependencies": { "ws": "^8" }
+}
