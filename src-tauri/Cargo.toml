@@ -1,6 +1,6 @@
 [package]
 name = "audio-switch"
-version = "0.1.0"
+version = "1.0.0"
 description = "Toggle the default audio device from the tray or a global hotkey"
 edition = "2021"
 
